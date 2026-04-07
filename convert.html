@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="convert.css">
+</head>
+<body>
+    <div class="container">
+        <div id="head">
+            <p><b>Metric/Imperial Unit Conversion</b></p>
+            <p id="twenty">20</p>
+            
+            <button id="convert-btn">
+                Convert
+            </button>
+        </div>
+
+        <div class="len">
+            <p id="len">
+                Lenght (<button id="metres">metres</button>/<button id="feet">feet</button>) <br>
+                <input type="number" id="length-value"> <br>
+                Result: <span id="len-result"></span>
+            </p>
+        </div>
+
+        <div class="vol">
+            <p id="vol">
+                Volume(<button id="litres">Litres</button>/<button id="gallons">Gallons</button>) <br>
+                <input type="number" id="vol-value"> <br>
+                Result: <span id="vol-result"></span>
+            </p>
+        </div>
+
+        <div class="mass">
+            <p id="mass">
+                Mass(<button id="kilogram">Kilogram</button>/<button id="pounds">Pounds</button>) <br>
+                <input type="number" id="mass-value"> <br>
+                Result: <span id="mass-result"></span>
+            </p>
+        </div>
+    </div>
+
+    <script src="convert.js"></script>
+</body>
+</html>
